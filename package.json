@@ -1,0 +1,17 @@
+{
+  "name": "prism",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Liquid-glass music player for the web (Next.js app lives in app/)",
+  "scripts": {
+    "dev": "npm --prefix app run dev",
+    "build": "npm --prefix app run build",
+    "start": "npm --prefix app run start",
+    "lint": "npm --prefix app run lint"
+  },
+  "dependencies": {
+    "next": "16.4.6",
+    "react": "19.3.0",
+    "react-dom": "19.3.0"
+  }
+}
